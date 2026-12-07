@@ -1019,7 +1019,7 @@
       try {
         const envelope = JSON.parse(event.data);
         const payload = envelope.payload || {};
-        const next = envelope.type === "state_sync" ? payload : payload.state;
+        const next = payload.state || (envelope.type === "state_sync" ? payload : null);
         if (next) applyState(next, { eventType: envelope.type, eventPayload: payload });
       } catch (error) {
         console.error("Invalid gym event", error);
