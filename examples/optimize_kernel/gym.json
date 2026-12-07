@@ -1,0 +1,18 @@
+{
+  "name": "Pure Python 2D stencil optimization",
+  "problem_name": "Periodic 2D convolution throughput",
+  "solution": "solution.py",
+  "grader": "grader.py",
+  "fault_check": "fault_check.py",
+  "metric_name": "Throughput score",
+  "direction": "maximize",
+  "baseline_score": 0.0,
+  "mode": "live",
+  "max_ticks": 10,
+  "islands": [
+    {"id": "isl-loop", "name": "Loop Tiling", "paradigm": "Loop ordering, tiling, and local reuse", "color": "#22d3ee"},
+    {"id": "isl-vector", "name": "Arithmetic Reduction", "paradigm": "Reduce Python overhead and exploit separability", "color": "#a855f7"},
+    {"id": "isl-algorithm", "name": "Algorithmic Reformulation", "paradigm": "Change the stencil representation", "color": "#10b981"}
+  ],
+  "models": [{"id": "mock", "name": "Mock offline proposer", "family": "mock"}]
+}

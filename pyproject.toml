@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "research-gym"
+version = "0.1.0"
+description = "A model-agnostic autonomous research engine"
+requires-python = ">=3.10"
+dependencies = []
+
+[project.scripts]
+research-gym = "research_gym.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["research_gym*"]

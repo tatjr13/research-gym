@@ -1,0 +1,181 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <meta name="theme-color" content="#070b14">
+  <meta name="description" content="Research Gym: an evolutionary multi-model research engine with immutable verification and cross-model whistleblower defense.">
+  <title>Research Gym — Evolutionary Research Cockpit</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23070b14'/%3E%3Cpath d='M17 46V18h17c9 0 14 5 14 12 0 5-3 9-8 11l10 5H39l-8-9v9zm10-18v8h7c3 0 5-1 5-4s-2-4-5-4z' fill='%2367e8f9'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="ambient ambient-a" aria-hidden="true"></div>
+  <div class="ambient ambient-b" aria-hidden="true"></div>
+
+  <header class="command-strip">
+    <a class="brand" href="./" aria-label="Research Gym home">
+      <svg class="brand-mark" viewBox="0 0 40 40" aria-hidden="true">
+        <path d="M8 31V9h12c6 0 10 3.4 10 8.5 0 3.6-2 6.3-5.5 7.7L32 31h-7l-6-7v7zm7-15v5h5c2.2 0 3.4-.8 3.4-2.5S22.2 16 20 16z" fill="currentColor"/>
+        <path d="M5 5h7M5 5v7M35 35h-7M35 35v-7" stroke="currentColor" stroke-width="1.4" opacity=".45"/>
+      </svg>
+      <span class="brand-copy"><strong>RESEARCH GYM</strong><small>EVOLUTIONARY RESEARCH OS</small></span>
+    </a>
+
+    <div class="scenario-control">
+      <label for="scenario-select">RESEARCH ENVIRONMENT</label>
+      <div class="select-wrap">
+        <span class="scenario-signal" aria-hidden="true"></span>
+        <select id="scenario-select" aria-label="Select research scenario">
+          <option value="navier_stokes">Navier–Stokes Blowup Search</option>
+          <option value="sn44_ppe">SN44 PPE Detection Gym</option>
+          <option value="matrix_kernel">Quantized Matrix Kernel</option>
+        </select>
+        <svg viewBox="0 0 12 8" aria-hidden="true"><path d="m1 1 5 5 5-5" fill="none" stroke="currentColor" stroke-width="1.5"/></svg>
+      </div>
+    </div>
+
+    <div class="command-actions">
+      <div id="mode-pill" class="mode-pill probing" title="Detecting execution mode"><span class="status-dot"></span><span id="mode-label">PROBING API</span></div>
+      <div class="playback" aria-label="Simulation playback controls">
+        <button id="play-btn" class="icon-button primary" type="button" aria-label="Play simulation" title="Play / pause (Space)">
+          <svg class="play-icon" viewBox="0 0 16 16" aria-hidden="true"><path d="m5 3 8 5-8 5z" fill="currentColor"/></svg>
+          <svg class="pause-icon" viewBox="0 0 16 16" aria-hidden="true"><path d="M4 3h3v10H4zM9 3h3v10H9z" fill="currentColor"/></svg>
+        </button>
+        <button id="step-btn" class="icon-button" type="button" aria-label="Advance one tick" title="Step one tick (S)"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="m3 3 7 5-7 5zM11 3h2v10h-2z" fill="currentColor"/></svg></button>
+        <div class="speed-control" aria-label="Playback speed">
+          <button type="button" data-speed="1" class="active" aria-pressed="true">1×</button>
+          <button type="button" data-speed="2" aria-pressed="false">2×</button>
+          <button type="button" data-speed="4" aria-pressed="false">4×</button>
+        </div>
+        <button id="reset-btn" class="icon-button" type="button" aria-label="Reset scenario" title="Reset scenario (R)"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M13.5 5A6 6 0 1 0 14 10h-2a4 4 0 1 1-.3-3H9l3-4 3 4h-1.5z" fill="currentColor"/></svg></button>
+      </div>
+      <button id="hack-btn" class="hack-button" type="button" title="Spawn an adversarial candidate for the whistleblower"><span aria-hidden="true">⚡</span> INJECT REWARD HACK</button>
+      <button id="help-btn" class="help-button" type="button" aria-expanded="false" aria-controls="help-drawer"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 1a7 7 0 1 0 0 14A7 7 0 0 0 8 1zm0 11.2a.9.9 0 1 1 0-1.8.9.9 0 0 1 0 1.8zm1.2-5.2c-.6.4-.3.8-.3 1.5H7.2c0-1.3.1-1.9 1-2.5.5-.3.7-.6.7-1.1 0-.6-.4-1-1.1-1-.8 0-1.2.5-1.2 1.3H4.8c0-1.8 1.1-3 3.1-3 1.8 0 3 1 3 2.5 0 1.1-.5 1.7-1.7 2.3z" fill="currentColor"/></svg><span>HOW IT WORKS</span></button>
+    </div>
+  </header>
+
+  <main>
+    <section class="mission-strip" aria-label="Active research run">
+      <div><span class="eyebrow">ACTIVE RESEARCH PROGRAM</span><h1 id="problem-name">Navier–Stokes Finite-Time Blowup Search</h1></div>
+      <div class="run-signature"><span id="run-id">rg-offline-001</span><span class="separator">/</span><span id="direction-label">MAXIMIZE</span><span class="separator">/</span><span>VERIFIED EVOLUTION</span></div>
+    </section>
+
+    <section class="kpi-grid" aria-label="Run telemetry">
+      <article class="kpi champion-kpi">
+        <div class="kpi-label"><span>CHAMPION SCORE</span><span class="kpi-icon gold">◆</span></div>
+        <div class="kpi-value-row"><strong id="kpi-score">—</strong><span id="kpi-delta" class="delta positive">—</span></div>
+        <div class="kpi-meta"><span id="kpi-metric">Residual Bound Tightness</span><span id="kpi-ci">95% CI —</span></div>
+      </article>
+      <article class="kpi">
+        <div class="kpi-label"><span>BEST ISLAND</span><span class="kpi-icon cyan">⌘</span></div>
+        <strong id="kpi-island" class="kpi-value compact">—</strong>
+        <div class="kpi-meta"><span id="kpi-island-detail">Awaiting lineage</span></div>
+      </article>
+      <article class="kpi">
+        <div class="kpi-label"><span>GENERATION / TICK</span><span class="kpi-icon violet">↗</span></div>
+        <div class="kpi-value-row"><strong id="kpi-generation">0</strong><span class="tick-value">/ <span id="kpi-tick">0</span></span></div>
+        <div class="kpi-meta"><span id="kpi-lineages">0 candidates sequenced</span></div>
+      </article>
+      <article class="kpi veto-kpi">
+        <div class="kpi-label"><span>WHISTLEBLOWER VETOES</span><span class="kpi-icon red">⛨</span></div>
+        <strong id="kpi-vetoes" class="kpi-value">0</strong>
+        <div class="kpi-meta"><span>Reward hacks blocked</span><span class="micro-status safe">ARMED</span></div>
+      </article>
+      <article class="kpi">
+        <div class="kpi-label"><span>NOVELTY REJECTIONS</span><span class="kpi-icon muted">◎</span></div>
+        <strong id="kpi-rejections" class="kpi-value">0</strong>
+        <div class="kpi-meta"><span>Duplicate compute avoided</span></div>
+      </article>
+      <article class="kpi">
+        <div class="kpi-label"><span>ESTIMATED COST / TOKENS</span><span class="kpi-icon green">◇</span></div>
+        <div class="kpi-value-row"><strong id="kpi-cost">$0.00</strong><span id="kpi-tokens" class="token-value">0 tok</span></div>
+        <div class="kpi-meta"><span>Across routed CLI workers</span></div>
+      </article>
+      <article class="kpi verifier-kpi">
+        <div class="kpi-label"><span>VERIFIER SHIELD</span><span id="verifier-light" class="shield-light"></span></div>
+        <div class="verifier-state"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 2 8 3v6c0 5.2-3.2 9.1-8 11-4.8-1.9-8-5.8-8-11V5zm-3 9 2.2 2.2L16 8.5" fill="none" stroke="currentColor" stroke-width="1.7"/></svg><strong id="kpi-verifier">SEALED &amp; VALID</strong></div>
+        <div class="kpi-meta verifier-meta"><span id="kpi-hash">grader_sha256 —</span><span id="kpi-ledger">LEDGER 0</span></div>
+      </article>
+    </section>
+
+    <div class="cockpit-grid">
+      <div class="center-stack">
+        <section class="panel arena-panel" aria-labelledby="arena-title">
+          <header class="panel-header">
+            <div><span class="panel-index">01 / EVOLUTIONARY LINEAGE</span><h2 id="arena-title">Multi-Island Genealogy Arena</h2></div>
+            <div class="arena-legend" aria-label="Node status legend"><span><i class="legend-dot champion"></i>Champion</span><span><i class="legend-dot valid"></i>Verified</span><span><i class="legend-dot vetoed"></i>Vetoed</span><span><i class="legend-dot rejected"></i>Novelty rejected</span></div>
+          </header>
+          <div id="arena-wrap" class="arena-wrap">
+            <canvas id="arena-canvas" aria-label="Interactive genealogy of research candidates. Select a node to inspect its hypothesis and verifier verdict."></canvas>
+            <div class="arena-topline"><span><i class="live-dot"></i><span id="arena-status">LINEAGE SYNCHRONIZED</span></span><span id="visible-nodes">0 NODES</span></div>
+            <div id="arena-tooltip" class="node-tooltip" role="tooltip" hidden></div>
+            <div class="arena-key"><span><i class="key-line gold"></i>champion path</span><span><i class="key-line violet"></i>cross-pollination</span><span>CLICK NODE → AUTOPSY</span></div>
+          </div>
+        </section>
+
+        <div class="analysis-grid">
+          <section class="panel chart-panel" aria-labelledby="chart-title">
+            <header class="panel-header compact-header">
+              <div><span class="panel-index">02 / MONOTONIC EVIDENCE</span><h2 id="chart-title">Champion Score Ratchet</h2></div>
+              <div class="chart-metric"><span id="chart-metric-name">Residual Bound Tightness</span><strong id="chart-best">—</strong></div>
+            </header>
+            <div class="chart-wrap"><canvas id="score-chart" aria-label="Champion score and per-island candidate scores over simulation ticks"></canvas></div>
+            <div class="chart-legend"><span><i class="legend-line baseline"></i><span id="baseline-label">Baseline</span></span><span id="target-legend"><i class="legend-line target"></i><span id="target-label">Rival target</span></span><span><i class="legend-line ratchet"></i>Verified champion</span></div>
+          </section>
+
+          <section class="panel inspector-panel" aria-labelledby="inspector-title">
+            <header class="panel-header compact-header">
+              <div><span class="panel-index">03 / CANDIDATE FORENSICS</span><h2 id="inspector-title">Node Autopsy</h2></div>
+              <span id="inspector-node-id" class="node-id">—</span>
+            </header>
+            <div id="inspector-content" class="inspector-content"><div class="empty-inspector">Select a lineage node to inspect its evidence.</div></div>
+          </section>
+        </div>
+      </div>
+
+      <aside class="right-stack" aria-label="Model allocation and shared research feed">
+        <section class="panel models-panel" aria-labelledby="models-title">
+          <header class="panel-header compact-header">
+            <div><span class="panel-index">04 / ADVERSARIAL ENSEMBLE</span><h2 id="models-title">CLI Model Battleground</h2></div>
+            <span class="ucb-badge">UCB1 ROUTER</span>
+          </header>
+          <div id="model-list" class="model-list"></div>
+          <div class="bandit-caption"><span>COMPUTE ALLOCATION</span><span>reward + exploration bonus</span></div>
+        </section>
+
+        <section class="panel reef-panel" aria-labelledby="reef-title">
+          <header class="panel-header compact-header">
+            <div><span class="panel-index">05 / SHARED ADVERSARIAL MEMORY</span><h2 id="reef-title">Shared Reef Live Stream</h2></div>
+            <span class="reef-live"><i></i>LIVE</span>
+          </header>
+          <div id="reef-stream" class="reef-stream" aria-live="polite"></div>
+        </section>
+      </aside>
+    </div>
+  </main>
+
+  <footer class="footer-strip"><span><i class="status-dot"></i>ZERO DEPENDENCIES · LOCAL-FIRST · DETERMINISTIC REPLAY</span><span>Every promotion is evidence. Every veto becomes memory.</span><a href="https://github.com/tatjr13/research-gym" target="_blank" rel="noreferrer">GITHUB ↗</a></footer>
+
+  <div id="drawer-backdrop" class="drawer-backdrop" hidden></div>
+  <aside id="help-drawer" class="help-drawer" aria-labelledby="drawer-title" aria-hidden="true">
+    <header class="drawer-header"><div><span class="eyebrow">SYSTEM FIELD MANUAL</span><h2 id="drawer-title">How Research Gym Works</h2></div><button id="close-help" class="icon-button" type="button" aria-label="Close field manual">×</button></header>
+    <div class="drawer-body">
+      <p class="drawer-lede">A closed evolutionary loop where models compete for compute, independent critics attack their evidence, and only verified gains enter shared memory.</p>
+      <ol class="loop-list">
+        <li><span>01</span><div><strong>Route with UCB1</strong><p>Codex, Kimi, Claude, and Gemini receive compute according to observed improvement plus an exploration bonus.</p></div></li>
+        <li><span>02</span><div><strong>Explore isolated paradigms</strong><p>Git worktrees keep incompatible research programs independent. Cross-island migration rescues plateaus without collapsing diversity.</p></div></li>
+        <li><span>03</span><div><strong>Reject before evaluating</strong><p>Novelty screening discards duplicate hypotheses before they consume model tokens or verifier runs.</p></div></li>
+        <li><span>04</span><div><strong>Pin the verifier</strong><p>The grader hash, sealed holdout, and fault-injection check make the target resistant to silent drift and trivial exploits.</p></div></li>
+        <li><span>05</span><div><strong>Whistleblow across models</strong><p>A different model inspects suspicious gains for reward hacks, leakage, monkey patches, and false precision.</p></div></li>
+        <li><span>06</span><div><strong>Ratchet and remember</strong><p>Verified champions move monotonically. Wins, failures, and vetoes enter the reef and append-only ledger.</p></div></li>
+      </ol>
+      <section class="cli-manual"><span class="eyebrow">CLI STACK SETUP</span><h3>Bring your own research workers</h3><p>Install and authenticate any worker, then register its shell invocation in your gym configuration. No SDK lock-in.</p><div id="manual-cli-list"></div><div class="code-block"><span>START THE LOCAL SERVER</span><code>python3 -m research_gym serve</code><button type="button" data-copy="python3 -m research_gym serve" aria-label="Copy server command">COPY</button></div></section>
+      <div class="wire-note"><span class="status-dot"></span><p><strong>One interface, three runtimes.</strong><br>Offline file preview uses the deterministic simulator. The local server upgrades this page to SSE automatically. GitHub Pages always stays safely offline.</p></div>
+    </div>
+  </aside>
+  <div id="toast-region" class="toast-region" role="status" aria-live="polite"></div>
+  <script src="app.js"></script>
+</body>
+</html>

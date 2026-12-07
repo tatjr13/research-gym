@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+.venv/
+.rgym_state/
+.codex_brief.md
+.kimi_brief.md
+.codex_report.md
+.DS_Store
